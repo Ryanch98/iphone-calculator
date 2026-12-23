@@ -1,0 +1,2 @@
+# Python 3.11+ (uses math.cbrt); Tkinter is included with most standard installations.
+# No third-party packages are required.
