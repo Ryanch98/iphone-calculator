@@ -14,7 +14,7 @@ A function-based calculator application built with Python and Tkinter, inspired 
 
 ## Requirements
 
-- Python 3.9+
+- Python 3.11+
 - Tkinter
 
 ## Run
